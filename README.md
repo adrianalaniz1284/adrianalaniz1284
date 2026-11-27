@@ -1,16 +1,22 @@
-## Hi there 👋
+# <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWJmNHpsc2hncWtjdDUxMG90czJvZXNvM3VmeG5zZW5iYXR0eWR2MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/PAuDiTd7DLwYagLGH3/giphy.gif" width="100"> Welcome to my GitHub, I'm Enzo
+![Banner Enzo Alaniz](Alaniz_Enzo.png)
 
-<!--
-**adrianalaniz1284/adrianalaniz1284** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/__________adrian____________/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](enzo.alaniz2002@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/channels/@me)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/542657288498?text=Hola%20quiero%20más%20información
+)
+[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/PEGASUS_221)
+## About Me
+I am currently in my first year of the Systems Programming degree at UNVIME (National University of Villa Mercedes). At the beginning, I had doubts about my future in this field, but over time I met excellent professors and classmates who helped me appreciate the true value of the degree. This experience has strengthened my motivation and inspired me to continue developing my skills in the world of programming.
 
-Here are some ideas to get you started:
+## Technologies 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://fedoraproject.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fedora-colored.svg" alt="Fedora" title="Fedora" width="36" height="36" /></a>
+
+## GitHub Stats 📊
+![GitHub Streak](https://streak-stats.demolab.com?user=AdrianAlaniz&theme=dracula&date_format=j%2Fn%5B%2FY%5D)
+
+## my life in programming 💻🫩
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjJpNTFnN2JxNjNueDF6cnBwdXl3NmNsZWZlbnl6emw5NW96cnpueiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Dh5q0sShxgp13DwrvG/giphy.gif" width="150" height="100"><img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTMwNHVmYjgwNnE4cTF3cTVta2VyMHRvbmpzZmhhNXlvZDJoZW1qZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fPOm3oqOWNFOMlLH1I/giphy.gif" width="150" height="100"><img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnBodmRvbzB2bG10NzNmMWEwaHc5cXg3M2Z5bmNqcXBuYmluM20ydSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fl3jw1xFrpmxGUrWzS/giphy.gif" width="150" height="100"><img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHVnbGhuODRkemJuempmdzZjOTE3ajlzbnVkMjUxb2wxMW03eHMzaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ov9jWu7BuHufyLs7m/giphy.gif" width="150" height="100">
+
