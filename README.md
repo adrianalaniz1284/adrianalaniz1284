@@ -8,7 +8,8 @@
 )
 [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/PEGASUS_221)
 ## About Me
-hi!! I sell ibuprofen 😋
+# hi!! 
+I sell ibuprofen 600 mg 😋
 
 ## Technologies 💻
 
