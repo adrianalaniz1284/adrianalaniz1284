@@ -8,7 +8,7 @@
 )
 [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/PEGASUS_221)
 ## About Me
-I am currently in my first year of the Systems Programming degree at UNVIME (National University of Villa Mercedes). At the beginning, I had doubts about my future in this field, but over time I met excellent professors and classmates who helped me appreciate the true value of the degree. This experience has strengthened my motivation and inspired me to continue developing my skills in the world of programming.
+hi!! I sell ibuprofen 😋
 
 ## Technologies 💻
 
