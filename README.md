@@ -9,7 +9,7 @@
 [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/PEGASUS_221)
 ## About Me
 ### 🖖 hi!! 
-I sell ibuprofen 600 mg 😋\
+I need a job 🫩\
 I lost access to my other account. Thanks!! 2-factor authenticator
 
 ## Technologies 💻
